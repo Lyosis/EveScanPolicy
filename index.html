@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EVE Scan — Privacy Policy</title>
+<!--
+  Page 100% statique : aucun JavaScript, aucune ressource externe, aucune police
+  distante, aucun analytics. Il n'existe donc aucun mécanisme capable de créer un
+  cookie — ce qui rend toute bannière de consentement inutile (App Store 5.1.2(i)).
+  Ne JAMAIS ajouter de <script>, d'iframe ni de ressource tierce à ce fichier.
+-->
+<style>
+  :root {
+    --bg:      #0b0f14;
+    --card:    #121820;
+    --text:    #e8edf3;
+    --muted:   #9aa7b4;
+    --accent:  #4a9eff;
+    --border:  rgba(255,255,255,.08);
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 20px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 6px; }
+  .updated { color: var(--muted); font-size: .875rem; margin: 0 0 32px; }
+  h2 {
+    font-size: 1.125rem;
+    margin: 32px 0 10px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--accent);
+  }
+  h2:first-of-type { border-top: 0; padding-top: 0; }
+  ul { padding-left: 22px; margin: 10px 0; }
+  li { margin: 6px 0; }
+  strong { color: #fff; }
+  a { color: var(--accent); }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin: 16px 0;
+  }
+  .note { color: var(--muted); font-size: .9375rem; }
+  footer {
+    margin-top: 40px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: .875rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>🔒 EVE Scan — Privacy Policy</h1>
+  <p class="updated">Last updated: August 14, 2026</p>
+
+  <h2>Owner and Data Controller</h2>
+  <div class="card">
+    <strong>Wilfrid Bombilaj</strong> — France<br>
+    <a href="mailto:wilfrid_dev@proton.me">wilfrid_dev@proton.me</a>
+  </div>
+  <p>EVE Scan is developed and published by an independent developer. There is no company,
+     no server infrastructure and no third party involved in the handling of your data.</p>
+
+  <h2>No Data Collection</h2>
+  <p>EVE Scan does not collect, store, or transmit any personal data to external servers.
+     <strong>The app has no backend and no user accounts.</strong> The developer has no access to your information.</p>
+
+  <h2>No Account Creation</h2>
+  <p>EVE Scan <strong>does not create user accounts.</strong> The app signs you in to your
+     <strong>existing EVE Online account</strong>, which is owned and operated by CCP Games, using the official
+     EVE Online SSO (OAuth 2.0 with PKCE). We cannot create, modify, or delete accounts on CCP Games' systems.</p>
+
+  <h2>Authentication and Security</h2>
+  <ul>
+    <li>Sign-in happens on <strong>CCP Games' own web page</strong>, opened through the system browser.
+        <strong>The app never sees your username or password.</strong></li>
+    <li>Authentication uses <strong>OAuth 2.0 with PKCE</strong>; no client secret is embedded in the app.</li>
+    <li>Access and refresh tokens are stored in the <strong>iOS Keychain</strong>, the encrypted credential
+        store provided by the operating system.</li>
+    <li>All network connections use <strong>HTTPS</strong>.</li>
+  </ul>
+
+  <h2>Local Storage Only</h2>
+  <p>All data displayed in the app (skills, wallet, mail, assets) is fetched directly from the official
+     EVE Online API (ESI) and stored temporarily on your device. <strong>Nothing is sent to the developer.</strong></p>
+
+  <h2>Data Retention</h2>
+  <ul>
+    <li><strong>On our servers: none.</strong> We operate no servers, so no data is retained by us at any time.</li>
+    <li><strong>Authentication tokens</strong> remain in your device's Keychain until you sign out or delete the app.</li>
+    <li><strong>Cached game data</strong> is held on your device only, and is cleared when you sign out.</li>
+  </ul>
+
+  <h2>Deleting Your Data</h2>
+  <p>Because EVE Scan creates no account and stores nothing on any server,
+     <strong>all of your data lives only on your device</strong>, and you are in full control of it at any time:</p>
+  <ul>
+    <li><strong>Sign out</strong> (Dashboard → account menu) <strong>revokes the app's access token with CCP Games</strong>,
+        so the app can no longer reach your character data — you will be asked to authorize the app again on your
+        next sign-in. It also deletes all authentication tokens from your device's Keychain and clears the cached
+        game data held on your device.</li>
+    <li><strong>Deleting the app</strong> removes all remaining local data from your device.</li>
+    <li>You can also review or revoke third-party application access at any time from your
+        <strong>EVE Online account settings</strong> on CCP Games' website.</li>
+  </ul>
+  <p>No request to the developer is required — deletion is immediate and entirely under your control.</p>
+
+  <h2>Your Rights</h2>
+  <p>Data protection law gives you rights of access, rectification, portability and erasure over personal data
+     held about you. <strong>We hold none:</strong> we operate no servers and collect no personal data, so there is
+     nothing for us to look up, correct, export or delete on your behalf. The data the app uses stays on your
+     device and is removed by signing out or deleting the app, as described above.</p>
+  <p>You remain free to contact us with any privacy question, and you retain the right to lodge a complaint
+     with your local data protection authority (in France, the CNIL).</p>
+
+  <h2>Third-Party Services</h2>
+  <p>The app talks directly from your device to the following public services. We receive nothing from them.</p>
+  <ul>
+    <li><strong>EVE Online ESI API</strong> (CCP Games) — game data</li>
+    <li><strong>EVE Online image server</strong> (CCP Games) — character portraits and item icons</li>
+    <li><strong>zKillboard</strong> — kill activity data (read-only, public data)</li>
+    <li><strong>Fuzzwork Market Data</strong> — public market price aggregates</li>
+  </ul>
+  <p>EVE Scan uses <strong>no analytics, no tracking, and no crash reporting.</strong></p>
+
+  <div class="card note">
+    This page is a plain static document. It contains no scripts, no trackers and no third-party
+    resources, and therefore sets no cookies.
+  </div>
+
+  <h2>Changes to This Policy</h2>
+  <p>If this policy changes, the updated version will be published on this page and the
+     “Last updated” date above will be revised. Material changes will also be reflected in the
+     Privacy section inside the app.</p>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:wilfrid_dev@proton.me">wilfrid_dev@proton.me</a></p>
+
+  <footer>
+    EVE Scan is an unofficial companion app and is not affiliated with CCP Games.
+    All EVE Online related materials are property of CCP Games hf.
+  </footer>
+
+</div>
+</body>
+</html>
